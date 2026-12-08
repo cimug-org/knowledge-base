@@ -1,0 +1,43 @@
+= CIM and AI
+
+This site is under construction.
+
+== AI Policy
+
+It's a changing thing
+
+The facts about AI, mainly references to a wide variety of papers on technical, environmental, democratic perspectives
+
+AI is shown scientifically to be detrimental to democracy and the environment, and it is being heavily pushed by people that like to roll back regulations and line their pockets. Likewise so much other technology.
+
+The science and math of AI itself is fine, and isn't going to be undone. It is always, 'how it is used'. For us, in technical settings, that shouldn't matter... But it can in all kinds of nuanced ways...
+
+== AI, Power Systems, and Operations Technology
+
+The powergrid is pulled on in interesting ways by AI and data centers, and there are interesting and significant architectural concerns we need to know about and be educating others on.
+Just because something is technically interesting and popular doesn't mean we need to plug it into everything. Likewise it can help in lots of areas, hurt in unexpected ways, and should not be used blindly.
+
+== AI references in IEC, UCA, CIM, etc.
+
+CIM and standards in general should be a sort of regulation and sort of semantic backbone to make AI BETTER. Not the other way around (primarily). 
+
+== AI, CIM and Semantics
+
+In particular, we and the semantic experts in our midst have said CIM should be refined and improve AI and the use of the models. That's true and good. Part of that is improving our UML, RDF, RDFS, XSD, and other kinds of profiles/use of external references. So we should be moving forward with what we have, not bootstrapping AI into everything.
+
+AI and communicating multiple complex facts, views, and histories
+
+AI in CIM vs CIM in AI
+
+AI Chats
+
+AI Agent
+
+RAG
+
+== AI and UCA / CIMug Tools
+
+
+Understanding (grasp) must equal extent of us (reach). E.g. know the tool, the models involved, the biases, etc.
+ 
+Cost must equal value. E.g. know the carbon cost per query, the original author of the reference, etc. 

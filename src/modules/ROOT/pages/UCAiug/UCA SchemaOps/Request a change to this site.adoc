@@ -5,4 +5,8 @@ This site is under construction.
 
 == How to submit a ticket in GitHub
 
-Requests are tracked via GitHub and Email primarily. contact us.
+Requests are tracked via GitHub and Email primarily. 
+
+If you wish to become a regular contributor or maintain certain edit permissions, xref:UCAiug/UCA Community/Contact.adoc[contact us].
+
+

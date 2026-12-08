@@ -9,3 +9,15 @@ include::../../../pages/CIMug//CIM Packages//About Grid (Formerly IEC 61970).ado
 include::../../../pages/CIMug//CIM Packages//About Enterprise (Formerly 61968).adoc[]
 
 include::../../../pages/CIMug//CIM Packages//About Market (Formerly 62325).adoc[]
+
+
+== Package Dependencies
+
+Basics of package dependencies across 13, 14, 16, 21
+
+See modeling guide and other resources.
+
+
+== Basics of Class Inheritance
+
+See modeling guide and other resources.

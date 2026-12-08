@@ -1,0 +1,52 @@
+= UCA Publications
+
+There are a variety of documents that may be published via UCAiug or CIMug. 
+
+This list may not be exhaustive, but should provide a baseline or cover most use cases. 
+
+Please navigate to the type of document you are interested in:
+
+* UCAiug
+** Journal Article (Paid subscription)
+*** Open to every UCAiug member. Every presenter at a UCAiug conference is invited to write a journal article. It must use the template and conform to the style guide, so it is consistent with other papers. Papers like these are posted in a public location, and so they will be discovered by web crawlers and, if the content is appropriate, shared with the public via UCAiug social media channels. Citations and references should lead to the UCAiug and any named authors.
+*** xref:./Journal Article Template.adoc[Journal Article Template]
+*** <link to style guide>
+*** <link to submit>
+** Open Access Journal Article
+*** These are a provided publication service for non-members who wish to publish, but fees may apply. Papers need to be well-translated, reviewed and edited. This establishes some credibility and vetting to the process to ensure high value for readers.
+*** xref:./Open Access Journal Article Template.adoc[Open Access Journal Article Template]
+*** <link to submit>
+** Conference Paper
+*** <description>
+*** xref:./Conference Paper Template.adoc[Conference Paper Template]
+*** <link to submit>
+** Technical Report
+*** <description>
+*** xref:./Technical Report Template.adoc[Technical Report Template]
+*** <link to submit>
+** White Paper
+*** <description>
+*** xref:./White Paper Template.adoc[White Paper Template]
+*** <link to submit>
+** CIMug-Specific Document Resources
+*** <description>
+*** xref:./CIMug-Specific Document Resources.adoc[CIMug-Specific Document Resources]
+*** <link to submit>
+** 61850ug-Specific
+*** <description>
+*** <link>
+*** <link to submit>
+
+You may be interested in presentation templates as well. UCAiug provides the following templates:
+
+* UCAiug
+** UCAiug PowerPoint Template
+*** <description>
+*** <link>
+** CIMug-Specific
+*** <description>
+*** <link>
+** 61850ug-Specific
+*** <description>
+*** <link>
+
