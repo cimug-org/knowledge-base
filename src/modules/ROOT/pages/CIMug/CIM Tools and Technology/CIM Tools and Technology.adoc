@@ -8,10 +8,12 @@ There are tools for:
 
 * Model Development
 ** Sparx:
-    *** Enterprise Architect
-    *** WebEA
-    *** ProCloud Server
-    *** Prolaborate
+*** Enterprise Architect:
+**** Useful EA knowledge
+**** Critical EA knowledge such as GUIDs, what XMI, etc.
+*** WebEA
+*** ProCloud Server
+*** Prolaborate
 ** CimConteXtor
 ** CimSyntaxGen
 ** CIMpal
@@ -111,3 +113,16 @@ List of All Tools Considered:
 * Box
 * Wordpress
 * Codeberg
+
+
+
+
+Application Profile Viewer:
+
+* https://eliagroup.github.io/application_profile_viewer/[Application Profile Viewer]
+* https://github.com/SOPTIM/RDFArchitect[SOPTIM/RDFArchitect on GitHub]
+* https://rdfarchitect.soptim.de/[RDFArchitect documentation]
+* https://github.com/SOPTIM/OpenCGMES[SOPTIM/OpenCGMES on GitHub]
+* https://cim-cgmes.github.io/[cim-cgmes.github.io]
+* https://linkml.io/linkml-registry/details/Netbeheer-Nederland_cgmes/[Netbeheer Nederland cgmes (LinkML registry)]
+

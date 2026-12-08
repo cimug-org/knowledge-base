@@ -1,0 +1,39 @@
+= Technical Report Template
+:sectnums:
+
+== Cover Page
+
+=== Title
+
+=== Task Force
+=== Standard Number
+=== Standard Title
+
+
+== Introduction
+
+* ...
+
+== Table of Contents (TOC)
+
+== Revision History
+
+* ...
+
+== Introduction
+
+== Embedded Content
+
+=== Images
+
+* PNG
+* JPEG
+* SVG
+* PUML
+* ...
+
+=== Code
+
+
+== Annex
+

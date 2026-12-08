@@ -2,7 +2,7 @@
 
 We always welcome suggestions and support in building better resorces for the community. Reach out and submit an idea! 
 
-Ideas submitted in the past we hope to get to:
+== Ideas submitted in the past we hope to get to:
 
 * Interactive tools to get to know CIM Schema, Profiles, Instance Data, and Oneline diagrams
 * Color coding / 'levels' / tags / other clear organizational helpers
@@ -12,3 +12,10 @@ Ideas submitted in the past we hope to get to:
 * Integrate more with the CIMug Reference Library
 * Get updates into Wikipedia for more visiblity and accuracy
 * URI policy/guidance would be great so people know how to use the proper URIs and how to mint ones for extensions in the right way
+
+
+== Open requests for feedback:
+
+Several discussions are active and calling for feedback from experts like you! Our hope is that the discussion will leave a good trail of breadcrumbs for those in need, and they might even result in a good information page in our knowledge base. See:
+
+* Bart's Question about Associations, etc. cims and owl indicate to use the inverse

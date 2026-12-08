@@ -6,7 +6,6 @@
 * https://www.ucaiug.io/prof-ap-cim/2.1/index.html[PROF-AP-CIM]
 * More to come...
 
-
 == Grid
 
 === RDF
@@ -27,4 +26,40 @@
 
 === XSD
 * ...
+
+
+
+== Other Profiles
+
+=== CGMES
+
+Common Grid Model Exchange Specification
+
+CIM Planning for European Markets
+
+See IEC61970-456
+
+=== ESMP
+
+European Style Market Profile
+
+=== CPSM
+
+Common Power System Model
+
+See IEC61970-452
+
+=== CDPSM
+
+CIM RDF Model Exchange Format for Distribution
+
+See IEC61968-13
+
+=== CIM Dynamics Profile
+
+See IEC61970-457
+
+=== North American Profile
+
+In progress
 

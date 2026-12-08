@@ -1,0 +1,26 @@
+= What is a class
+
+This site is under construction.
+
+
+== Class
+
+Definition
+
+Example code / text / image
+
+== Attribute
+
+== Property
+
+== Multiplicity
+
+== Cardinality
+
+== Association
+
+== Inheritance
+
+== Specialization
+
+== Generalization

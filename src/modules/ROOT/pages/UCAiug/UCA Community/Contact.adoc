@@ -19,6 +19,30 @@ tviegut@ucaiug.org
 
 jesse@ucaiug.org
 
+
+
+.TF 14 Part Team Leads 
+[%header, role="table-scroll"]
+|===
+|Part Team |Part Team Lead |Contact Info
+
+|1 |x |s
+|2 |x |s
+|3 |x |s
+|4 |x |s
+|5 |x |s
+|6 |x |s
+|7 |x |s
+|8 |x |s
+|9 |x |s
+|10 |x |s
+|11 |x |s
+|102 |x |s
+|103 |x |s
+
+|===
+
+
 === TF16
 
 biverson@ucaiug.org
