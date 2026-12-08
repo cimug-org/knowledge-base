@@ -7,10 +7,27 @@
     <link rel="canonical" href="https://www.ucaiug.io/getting-started-with-cim/CIMug/Getting%20Started%20with%20CIM/Layers%20of%20CIM.html">
     <link rel="prev" href="Future%20ideas%20for%20Getting%20Started%20with%20CIM.html">
     <link rel="next" href="Real%20World%20Examples.html">
-    <meta name="generator" content="Antora 3.1.15">
+    <meta name="generator" content="Antora 3.2.3">
     <link rel="stylesheet" href="../../_/css/site.css">
   </head>
   <body class="article">
+<link rel="stylesheet" href="https://cdn.datatables.net/1.10.24/css/jquery.dataTables.min.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.10.24/js/jquery.dataTables.min.js"></script>
+
+<script>
+  $(function () {
+    $('.table-scroll table, table.table-scroll').each(function () {
+      if (!$.fn.dataTable.isDataTable(this)) {
+        $(this).DataTable({
+          searching: true, // Adds the filter box
+          ordering: true,  // Sort by clicking column headers
+          scrollX: true    // Keeps wide tables horizontally scrollable
+        });
+      }
+    });
+  });
+</script>
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
@@ -490,12 +507,6 @@
     <a class="nav-link" href="Layers%20of%20CIM.html">Layers of CIM</a>
   </li>
   <li class="nav-item" data-depth="4">
-<<<<<<< HEAD:CIMug/Getting Started with CIM/Layers of CIM.html
-    <a class="nav-link" href="Layers%20of%20CIM.html">Layers of CIM</a>
-  </li>
-  <li class="nav-item" data-depth="4">
-=======
->>>>>>> e6b391b441202642507131a45a3b375214d95472:build/site/CIMug/Getting Started with CIM/Layers of CIM.html
     <a class="nav-link" href="Real%20World%20Examples.html">Real World Examples</a>
   </li>
 </ul>
@@ -539,17 +550,13 @@
     <li><a href="Layers%20of%20CIM.html">Layers of CIM</a></li>
   </ul>
 </nav>
-<div class="edit-this-page"><a href="file:///C:/Users/jarth/Desktop/My%20Organization/Apps/code/git/UCAiug%20Knowledge%20Base/getting-started-with-cim/src/modules/ROOT/pages/CIMug/Getting%20Started%20with%20CIM/Layers%20of%20CIM.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/cimug-org/getting-started-with-cim/edit/HEAD/src/modules/ROOT/pages/CIMug/Getting%20Started%20with%20CIM/Layers%20of%20CIM.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Contents" data-levels="2">
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<<<<<<< HEAD:CIMug/Getting Started with CIM/Layers of CIM.html
-<<<<<<<< HEAD:CIMug/Getting Started with CIM/Layers of CIM.html
-=======
->>>>>>> e6b391b441202642507131a45a3b375214d95472:build/site/CIMug/Getting Started with CIM/Layers of CIM.html
 <h1 class="page">Layers of CIM</h1>
 <div class="sect1">
 <h2 id="_ontology"><a class="anchor" href="#_ontology"></a>Ontology</h2>
@@ -629,200 +636,6 @@
 <div class="sect2">
 <h3 id="_der"><a class="anchor" href="#_der"></a>DER</h3>
 
-<<<<<<< HEAD:CIMug/Getting Started with CIM/Layers of CIM.html
-========
-<h1 class="page">CIM and Organizations</h1>
-<div id="preamble">
-<div class="sectionbody">
-<div class="paragraph">
-<p>This site is under construction. If any organization is erroneously listed or not listed here, that is not intentional. Please <a href="../../UCAiug/UCA%20Community/Contact.html" class="xref page">contact us</a> if you&#8217;d like to improve this page.</p>
-</div>
-</div>
-</div>
-<div class="sect1">
-<h2 id="_about_cim_relationships"><a class="anchor" href="#_about_cim_relationships"></a>About CIM Relationships</h2>
-<div class="sectionbody">
-<div class="sect2">
-<h3 id="_utilities"><a class="anchor" href="#_utilities"></a>Utilities</h3>
-<div class="ulist">
-<ul>
-<li>
-<p>One high value use case (need one STRONG example)</p>
-</li>
-<li>
-<p>Define a focused profile</p>
-</li>
-<li>
-<p>Pick source-of-truth system</p>
-</li>
-<li>
-<p>Map legacy to CIM terms</p>
-</li>
-<li>
-<p>Pilot, then institutionalize</p>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_tsos"><a class="anchor" href="#_tsos"></a>TSOs</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Transmission_system_operator" class="bare">https://en.wikipedia.org/wiki/Transmission_system_operator</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_rtos"><a class="anchor" href="#_rtos"></a>RTOs</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Regional_transmission_organization_(North_America" class="bare">https://en.wikipedia.org/wiki/Regional_transmission_organization_(North_America</a>)</p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_isos"><a class="anchor" href="#_isos"></a>ISOs</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Regional_transmission_organization_(North_America)#Independent_system_operator" class="bare">https://en.wikipedia.org/wiki/Regional_transmission_organization_(North_America)#Independent_system_operator</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_dsos"><a class="anchor" href="#_dsos"></a>DSOs</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Distribution_network_operator" class="bare">https://en.wikipedia.org/wiki/Distribution_network_operator</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_non_profits"><a class="anchor" href="#_non_profits"></a>Non-Profits</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_independent_labs"><a class="anchor" href="#_independent_labs"></a>Independent Labs</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_national_labs"><a class="anchor" href="#_national_labs"></a>National Labs</h3>
-<div class="paragraph">
-<p>For general information, see</p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_vendors"><a class="anchor" href="#_vendors"></a>Vendors</h3>
-
-</div>
-</div>
-</div>
-<div class="sect1">
-<h2 id="_about_organizations"><a class="anchor" href="#_about_organizations"></a>About Organizations</h2>
-<div class="sectionbody">
-<div class="sect2">
-<h3 id="_cigre"><a class="anchor" href="#_cigre"></a>CIGRE</h3>
-<div class="paragraph">
-<p><a href="https://www.cigre.org/GB/about/introducing-cigre" class="bare">https://www.cigre.org/GB/about/introducing-cigre</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_criepi"><a class="anchor" href="#_criepi"></a>CRIEPI</h3>
-<div class="paragraph">
-<p><a href="https://en.wikipedia.org/wiki/Central_Research_Institute_of_Electric_Power_Industry" class="bare">https://en.wikipedia.org/wiki/Central_Research_Institute_of_Electric_Power_Industry</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_entso_e"><a class="anchor" href="#_entso_e"></a>ENTSO-E</h3>
-<div class="paragraph">
-<p>You may visit their website at <a href="https://www.entsoe.eu/" class="bare">https://www.entsoe.eu/</a></p>
-</div>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/European_Network_of_Transmission_System_Operators_for_Electricity" class="bare">https://en.wikipedia.org/wiki/European_Network_of_Transmission_System_Operators_for_Electricity</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_epri"><a class="anchor" href="#_epri"></a>EPRI</h3>
-<div class="paragraph">
-<p>You may visit their website at <a href="https://www.epri.com/" class="bare">https://www.epri.com/</a></p>
-</div>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Electric_Power_Research_Institute" class="bare">https://en.wikipedia.org/wiki/Electric_Power_Research_Institute</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_ferc"><a class="anchor" href="#_ferc"></a>FERC</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/Federal_Energy_Regulatory_Commission" class="bare">https://en.wikipedia.org/wiki/Federal_Energy_Regulatory_Commission</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_iec"><a class="anchor" href="#_iec"></a>IEC</h3>
-<div class="paragraph">
-<p>International Electrotechnical Commission</p>
-</div>
-<div class="sect3">
-<h4 id="_syc_smart_energy_wg3"><a class="anchor" href="#_syc_smart_energy_wg3"></a>SyC Smart Energy (WG3)</h4>
-<div class="paragraph">
-<p><a href="https://syc-se.iec.ch/deliveries/iec-tr-63097-smart-grid-roadmap/architecture-framework-sgam/" class="bare">https://syc-se.iec.ch/deliveries/iec-tr-63097-smart-grid-roadmap/architecture-framework-sgam/</a></p>
-</div>
-<div class="paragraph">
-<p><a href="https://syc-se.iec.ch/deliveries/sgam-basics/" class="bare">https://syc-se.iec.ch/deliveries/sgam-basics/</a></p>
-</div>
-<div class="paragraph">
-<p>For general information, see</p>
-</div>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_ieee"><a class="anchor" href="#_ieee"></a>IEEE</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_iso"><a class="anchor" href="#_iso"></a>ISO</h3>
-<div class="paragraph">
-<p>For general information, see</p>
-</div>
-<div class="sect3">
-<h4 id="_bim"><a class="anchor" href="#_bim"></a>BIM</h4>
-<div class="paragraph">
-<p>For general information, see <a href="https://www.iso.org/sectors/building-construction/building-information-modelling" class="bare">https://www.iso.org/sectors/building-construction/building-information-modelling</a></p>
-</div>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_nerc"><a class="anchor" href="#_nerc"></a>NERC</h3>
-<div class="paragraph">
-<p>For general information, see <a href="https://en.wikipedia.org/wiki/North_American_Electric_Reliability_Corporation" class="bare">https://en.wikipedia.org/wiki/North_American_Electric_Reliability_Corporation</a></p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_w3c"><a class="anchor" href="#_w3c"></a>W3C</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_ietf"><a class="anchor" href="#_ietf"></a>IETF</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_omg"><a class="anchor" href="#_omg"></a>OMG</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_ansi"><a class="anchor" href="#_ansi"></a>ANSI</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_naesb"><a class="anchor" href="#_naesb"></a>NAESB</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_uncefact"><a class="anchor" href="#_uncefact"></a>UN/CEFACT</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_niso"><a class="anchor" href="#_niso"></a>NISO</h3>
-
-</div>
-<div class="sect2">
-<h3 id="_nist"><a class="anchor" href="#_nist"></a>NIST</h3>
-<div class="paragraph">
-<p>NationalInstitute of Standards and Technology</p>
-</div>
->>>>>>>> e6b391b441202642507131a45a3b375214d95472:build/site/CIMug/Getting Started with CIM/CIM and Organizations.html
-=======
->>>>>>> e6b391b441202642507131a45a3b375214d95472:build/site/CIMug/Getting Started with CIM/Layers of CIM.html
 </div>
 </div>
 </div>

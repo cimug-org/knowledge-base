@@ -1,6 +1,0 @@
-= CIM Reference Library
-
-This site is under construction.
-
-The CIM Reference Library is for items that are not actual CIM Models or official Task Force Documents, but are directly related to active CIMug work.
-
