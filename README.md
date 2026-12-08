@@ -1,4 +1,3 @@
-# getting-started-with-cim
+# knowledge-base
 
-A site for newcomers to UCAIug who want to learn all about the Common Information Model (CIM)
-
+A site for newcomers to UCAIug who want to learn all about our models and methods

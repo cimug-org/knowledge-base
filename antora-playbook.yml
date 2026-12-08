@@ -1,6 +1,6 @@
 site:
-  url: https://www.ucaiug.io/getting-started-with-cim
-  # base_url: /getting-started-with-cim
+  url: https://www.ucaiug.io/knowledge-base
+  # base_url: /knowledge-base
   start_page: ROOT::index.adoc
 content:
   sources:
