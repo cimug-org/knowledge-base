@@ -1,7 +1,0 @@
-= CIM University
-
-CIM University is a set of training classes that take place multiple times throughout the year at CIMug events. 
-
-If you are interested, please join us! It's a great way to get rich history and the latest developments from the source.
-
-<List of classes to be added>

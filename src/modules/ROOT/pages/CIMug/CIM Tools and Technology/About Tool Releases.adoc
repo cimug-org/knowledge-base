@@ -1,8 +1,0 @@
-= About Tool Releases
-
-This site is under construction.
-
-== Release Schedules
-
-== Release Planning
-

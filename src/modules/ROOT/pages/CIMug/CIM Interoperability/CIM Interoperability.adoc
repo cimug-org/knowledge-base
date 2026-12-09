@@ -1,7 +1,0 @@
-= CIM Interoperability
-
-This site is under construction.
-
-Exchange
-
-A profile is the standard for exchange. It is the primary document to define the requirements for interoperability (IOP) tests.
