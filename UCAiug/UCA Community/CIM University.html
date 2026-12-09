@@ -7,10 +7,27 @@
     <link rel="canonical" href="https://www.ucaiug.io/knowledge-base/UCAiug/UCA%20Community/CIM%20University.html">
     <link rel="prev" href="CIM%20Research%20Projects.html">
     <link rel="next" href="Community%20Discussion%20Boards.html">
-    <meta name="generator" content="Antora 3.1.15">
+    <meta name="generator" content="Antora 3.2.3">
     <link rel="stylesheet" href="../../_/css/site.css">
   </head>
   <body class="article">
+<link rel="stylesheet" href="https://cdn.datatables.net/1.10.24/css/jquery.dataTables.min.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.10.24/js/jquery.dataTables.min.js"></script>
+
+<script>
+  $(function () {
+    $('.table-scroll table, table.table-scroll').each(function () {
+      if (!$.fn.dataTable.isDataTable(this)) {
+        $(this).DataTable({
+          searching: true, // Adds the filter box
+          ordering: true,  // Sort by clicking column headers
+          scrollX: true    // Keeps wide tables horizontally scrollable
+        });
+      }
+    });
+  });
+</script>
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
@@ -539,7 +556,7 @@
     <li><a href="CIM%20University.html">CIM University</a></li>
   </ul>
 </nav>
-<div class="edit-this-page"><a href="file:///C:/Users/jarth/Desktop/My%20Organization/Apps/code/git/UCAiug%20Knowledge%20Base/knowledge-base/src/modules/ROOT/pages/UCAiug/UCA%20Community/CIM%20University.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/cimug-org/knowledge-base/edit/HEAD/src/modules/ROOT/pages/UCAiug/UCA%20Community/CIM%20University.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Contents" data-levels="2">
