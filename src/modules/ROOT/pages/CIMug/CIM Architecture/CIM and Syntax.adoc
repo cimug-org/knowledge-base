@@ -1,0 +1,5 @@
+= CIM and Syntax
+
+This site is under construction.
+
+Syntax focuses on structure, while semantic focuses on logic.

@@ -1,0 +1,44 @@
+= CIM and Other Standards
+
+This site is under construction. If any standard is erroneously listed or not listed here, that is not intentional. Please contact us if you'd like to improve this page.
+
+== Related Organizations
+
+=== IEC
+
+=== W3C
+
+== Related Standards
+
+=== COSEM
+
+COSEM (Companion Specification for Energy Metering) is an object-oriented data model that represents all data and functionality within energy metering devices.
+
+IEC 62056 DLMS/COSEM
+
+=== DLMS
+
+Device Language Message Specification
+
+IEC 62056 DLMS/COSEM
+
+== Standards Referenced in CIM
+
+=== DCAT
+
+=== SKOS
+
+=== GeoJSON
+
+=== GeoSPARQL
+
+=== WKT
+
+
+== Standards Related to CIM Tooling
+
+=== Turtle (ttl)
+
+=== SHACL
+
+=== SPARQL

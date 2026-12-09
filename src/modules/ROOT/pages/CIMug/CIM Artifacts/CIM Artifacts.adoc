@@ -1,0 +1,13 @@
+= CIM Artifacts
+
+This site is under construction.
+
+
+xref:CIMug/CIM Artifacts/CIM UML.adoc[CIM UML]
+
+xref:CIMug/CIM Artifacts/CIM Draft Profiles.adoc[CIM Draft Profiles]
+
+xref:CIMug/CIM Artifacts/CIM Draft Artifacts.adoc[CIM Draft Artifacts]
+
+xref:CIMug/CIM Artifacts/CIM Archive.adoc[CIM Archive]
+

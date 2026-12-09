@@ -1,0 +1,32 @@
+= Intro to Sparx EA
+
+This site is under construction.
+
+== What is Sparx EA
+
+== How to access Sparx EA
+
+== How UCAig uses Sparx EA
+
+=== Common Use Cases
+
+==== Making Overview Diagrams
+
+==== Features
+
+==== Adding a Linked Note
+
+==== Visualizing Add / Modify / Delete in UML
+
+==== Adding a New Class
+
+==== Adding a New Attribute
+
+==== Adding a New Association
+
+==== Adding a New Enumeration
+
+==== Hiding / Showing Associations
+
+== Useful Shortcuts
+
