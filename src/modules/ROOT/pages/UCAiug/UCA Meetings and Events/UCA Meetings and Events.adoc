@@ -4,7 +4,6 @@
 
 UCAiug holds and facilitates numerous meetings which are available to the public.
 
-* SchemaOps
 * UCAIug TF13
 * UCAIug TF14
 * UCAIug TF14 Part 1
@@ -12,8 +11,15 @@ UCAiug holds and facilitates numerous meetings which are available to the public
 * UCAIug TF16
 * UCAIug TF19
 * UCAIug TF21
+* SchemaOps
 
 == Members-only Meetings
 
 UCAiug holds and facilitates some meetings which are available upon request by members.
+
+== How to Participate
+
+
+== How Meetings are Planned
+
 

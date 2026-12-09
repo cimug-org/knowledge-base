@@ -5,6 +5,8 @@
 *** xref:UCAiug/UCA TFs.adoc[UCA TFs]
 *** xref:UCAiug/UCAiug and CIM IP.adoc[UCAiug and CIM IP]
 *** xref:UCAiug/UCA Community/UCA Community.adoc[UCA Community]
+**** xref:UCAiug/UCA Community/CIM Research Projects.adoc[CIM Research Projects]
+**** xref:UCAiug/UCA Community/CIM University.adoc[CIM University]
 **** xref:UCAiug/UCA Community/Community Discussion Boards.adoc[Community Discussion Boards]
 **** xref:UCAiug/UCA Community/Contact.adoc[Contact]
 **** xref:UCAiug/UCA Community/Focus Groups.adoc[Focus Groups]

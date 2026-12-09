@@ -43,6 +43,21 @@ Once you've made the edits and reviewed the locally built html, you're ready to 
 
 Ensure that the paths are correct. Commit to Git, and verify that GitHub is automatically building the live site. Review the live site, and repeat the process as needed.
 
+=== GitHub Steps
+
+Merge updates to master
+
+Delete and recreate tag, or create a new tag
+
+Delete and recreate release, or create a new release
+
+The build should automatically kick off. Check it here: https://github.com/cimug-org/knowledge-base/actions
+
+Review the live site
+
+
+==== Configure settings
+
 === Misc notes
 
 * We need to add more details on how to set up GitHub pages for automatically building the site. For now, use other existing sites as a reference.
